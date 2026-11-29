@@ -35,8 +35,20 @@ python codigo/03_contagem_eixos.py dados/exemplo_ficticio.csv
 
 A pesquisa segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e a Resolução nº 510/2016 do Conselho Nacional de Saúde, art. 1º, parágrafo único, incisos II e III.
 
+## Use, adapte, melhore
+Este material foi pensado para ser **coletivo**. Ele pode ser usado:
+- como ponto de partida para estudar a violência política contra outras parlamentares;
+- para adaptar o livro de códigos a outras plataformas;
+- para melhorar os scripts;
+- ou só como inspiração para pensar método e ética na pesquisa com redes sociais.
+
+Para contribuir:
+- **Sugestões, dúvidas e erros encontrados:** abra uma [issue](../../issues).
+- **Melhorias no código ou nos documentos:** envie um pull request.
+- **Ao reutilizar:** cite a fonte (abaixo) e mantenha o cuidado com os dados das pessoas que comentam. Nada de publicar comentários, nomes de usuário ou identificadores.
+
 ## Como citar
-DAVIDSON, Raquel de Queiroz. **Violência política de gênero e raça nos comentários do X**: material de pesquisa. [S. l.]: GitHub, 2026. Disponível em: [URL DO REPOSITÓRIO]. Acesso em: [DATA].
+DAVIDSON, Raquel de Queiroz. **Violência política de gênero e raça nos comentários do X**: material de pesquisa. [S. l.]: GitHub, 2026. Disponível em: https://github.com/rqlqrzdvdsn/vpg-comentarios-x. Acesso em: [data de acesso].
 
 ## Licenças
 - Textos da pasta `docs/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR).
