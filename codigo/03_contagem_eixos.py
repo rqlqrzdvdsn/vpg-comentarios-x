@@ -17,7 +17,7 @@ import sys
 
 import pandas as pd
 
-# Expressões regulares do Apêndice E, sem distinção entre maiúsculas e minúsculas.
+# Expressões regulares do Apêndice D do TCC (docs/termos_eixos.md), sem distinção entre maiúsculas e minúsculas.
 # O eixo "maternidade e feminilidade" não tem contagem por palavras: os termos
 # (louça, tanque, cozinha, filho) aparecem sobretudo em comentários que não são
 # ataques, e os exemplos foram localizados pela leitura.
