@@ -1,0 +1,60 @@
+# ─────────────────────────────────────────────────────────────
+# PROTEÇÃO DE DADOS: nada do corpus entra neste repositório.
+# Qualquer planilha, exportação ou imagem fica de fora por padrão.
+# ─────────────────────────────────────────────────────────────
+
+# Planilhas e tabelas
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.ods
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# exceção: o exemplo inventado para testar o script
+!dados/exemplo_ficticio.csv
+
+# Exportações do Zeeschuimer e outros dados brutos
+*.ndjson
+*.jsonl
+*.json
+*.zip
+
+# Imagens e mídias baixadas dos comentários
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+
+# Páginas geradas com dados (exploradores)
+*.html
+
+# Modelos treinados (podem memorizar trechos dos dados)
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+modelos/
+checkpoints/
+
+# Pastas restritas, chaves e segredos
+restrito/
+dados_brutos/
+dados_processados/
+.env
+*.key
+secrets*
+credenciais*
+
+# Sistema e editores
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
