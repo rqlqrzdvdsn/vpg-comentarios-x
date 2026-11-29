@@ -14,12 +14,12 @@ O repositório reúne **o método, e não os dados**: o protocolo de coleta, o l
 | [docs/protocolo_coleta.md](docs/protocolo_coleta.md) | Coleta, tratamento, versões do corpus, limitações | Apêndice A |
 | [docs/livro_de_codigos.md](docs/livro_de_codigos.md) | Categorias, definições, contagens e relação com os eixos | Quadros 1 e 2 (Apêndice B) |
 | [docs/metricas_classificador.md](docs/metricas_classificador.md) | BERTimbau, etapas, precisão, recall e F1 | Apêndice C |
-| [docs/dicionario_de_dados.md](docs/dicionario_de_dados.md) | Colunas da planilha do corpus e o modelo 5W2H | Apêndice D |
-| [docs/termos_eixos.md](docs/termos_eixos.md) | Expressões usadas na contagem dos eixos | Apêndice E |
+| [docs/dicionario_de_dados.md](docs/dicionario_de_dados.md) | Colunas da planilha do corpus e o modelo 5W2H | Só aqui (citado na seção 3.1) |
+| [docs/termos_eixos.md](docs/termos_eixos.md) | Expressões usadas na contagem dos eixos | Apêndice D |
 | [docs/decisoes/](docs/decisoes/) | Decisões de método: pseudonimização, textos repetidos, dados não publicados | — |
 | [codigo/01_limpeza_csv_zeeschuimer.ipynb](codigo/01_limpeza_csv_zeeschuimer.ipynb) | Limpeza do CSV exportado (versão de março de 2026, com o erro das aspas, mantido como registro) | Seção 3.1 e Apêndice A |
 | [codigo/02_limpeza_pseudonimizacao_ndjson.py](codigo/02_limpeza_pseudonimizacao_ndjson.py) | Leitura direta do NDJSON, deduplicação e pseudonimização com chave (HMAC), pensada para as próximas coletas | Agenda futura (Considerações finais) |
-| [codigo/03_contagem_eixos.py](codigo/03_contagem_eixos.py) | Contagem dos eixos da seção 3.3 | Apêndice E |
+| [codigo/03_contagem_eixos.py](codigo/03_contagem_eixos.py) | Contagem dos eixos da seção 3.3 | Apêndice D |
 | [dados/](dados/) | Só um exemplo **fictício** para testar o script | — |
 
 ## Como rodar a contagem dos eixos

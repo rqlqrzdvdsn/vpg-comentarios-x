@@ -1,6 +1,6 @@
 # Termos usados na contagem dos eixos
 
-Corresponde ao Apêndice E do TCC. O script está em [codigo/03_contagem_eixos.py](../codigo/03_contagem_eixos.py).
+Corresponde ao Apêndice D do TCC. O script está em [codigo/03_contagem_eixos.py](../codigo/03_contagem_eixos.py).
 
 **Como foi contado**
 - Busca por expressões regulares no texto limpo dos 3.958 comentários (coluna `comentario_texto_limpo`), sem distinção entre maiúsculas e minúsculas, em Python (pandas).

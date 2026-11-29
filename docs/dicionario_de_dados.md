@@ -1,6 +1,6 @@
 # Dicionário de dados
 
-Corresponde ao Apêndice D do TCC. Descreve as colunas da planilha final do corpus (que **não é publicada**; ver [dados/README.md](../dados/README.md)) e o elemento do modelo 5W2H a que cada uma corresponde (Ferreira; Ferreira, 2025).
+Este dicionário fica só neste repositório: o TCC remete a ele na seção 3.1 e no Apêndice B. Descreve as colunas da planilha final do corpus (que **não é publicada**; ver [dados/README.md](../dados/README.md)) e o elemento do modelo 5W2H a que cada uma corresponde (Ferreira; Ferreira, 2025).
 
 | Coluna | O que registra | 5W2H |
 |---|---|---|
