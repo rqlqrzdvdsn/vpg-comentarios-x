@@ -1,55 +1,59 @@
-# Violência política de gênero e raça nos comentários do X: material de pesquisa
+# Violência política de gênero e raça nos comentários do X: um guia aberto
 
-Material complementar do Trabalho de Conclusão de Curso *Entre a presença digital e a violência: discurso de ódio e impasses para mulheres negras na política a partir de Talíria Petrone*:
-- Curso de Graduação em História, Universidade Federal de Santa Catarina (UFSC), 2026.
-- Orientação: Profa. Dra. Janine Gomes da Silva.
-- A pesquisa integra o projeto PIBIC/CNPq do Laboratório de Estudos de Gênero e História (LEGH/UFSC).
+Quando uma parlamentar negra publica nas redes, o que chega de volta nos comentários? Este repositório reúne **o caminho** que usamos para responder a essa pergunta no caso da deputada federal Talíria Petrone: como coletar os comentários, limpar o material, proteger quem comenta, ler e classificar, e contar sem perder a interpretação.
 
-O repositório reúne **o método, e não os dados**: o protocolo de coleta, o livro de códigos, o dicionário de dados, as métricas do classificador e o código de tratamento. Os comentários coletados não são publicados (ver [dados/README.md](dados/README.md)).
+Ele foi pensado para ser **usado, adaptado e melhorado** por outras pessoas:
+- quem quer estudar outra parlamentar, outra eleição ou outra rede;
+- quem quer só um livro de códigos para começar;
+- quem procura inspiração para fazer pesquisa com redes sociais com cuidado ético.
 
-## O que tem aqui
+> 🔒 **Aqui não há comentários coletados.** Há o método, os materiais e o código. Os dados identificam pessoas e não são publicados ([por quê](guia/cuidados.md)).
 
-| Pasta ou arquivo | Conteúdo | No TCC |
+## O caminho
+
+| | Passo | Para quê |
 |---|---|---|
-| [docs/protocolo_coleta.md](docs/protocolo_coleta.md) | Coleta, tratamento, versões do corpus, limitações | Apêndice A |
-| [docs/livro_de_codigos.md](docs/livro_de_codigos.md) | Categorias, definições, contagens e relação com os eixos | Quadros 1 e 2 (Apêndice B) |
-| [docs/metricas_classificador.md](docs/metricas_classificador.md) | BERTimbau, etapas, precisão, recall e F1 | Apêndice C |
-| [docs/dicionario_de_dados.md](docs/dicionario_de_dados.md) | Colunas da planilha do corpus e o modelo 5W2H | Só aqui (citado na seção 3.1) |
-| [docs/termos_eixos.md](docs/termos_eixos.md) | Expressões usadas na contagem dos eixos | Apêndice D |
-| [docs/decisoes/](docs/decisoes/) | Decisões de método: pseudonimização, textos repetidos, dados não publicados | — |
-| [codigo/01_limpeza_csv_zeeschuimer.ipynb](codigo/01_limpeza_csv_zeeschuimer.ipynb) | Limpeza do CSV exportado (versão de março de 2026, com o erro das aspas, mantido como registro) | Seção 3.1 e Apêndice A |
-| [codigo/02_limpeza_pseudonimizacao_ndjson.py](codigo/02_limpeza_pseudonimizacao_ndjson.py) | Leitura direta do NDJSON, deduplicação e pseudonimização com chave (HMAC), pensada para as próximas coletas | Agenda futura (Considerações finais) |
-| [codigo/03_contagem_eixos.py](codigo/03_contagem_eixos.py) | Contagem dos eixos da seção 3.3 | Apêndice D |
-| [dados/](dados/) | Só um exemplo **fictício** para testar o script | — |
+| 1 | [Coletar](guia/1-coletar.md) | Juntar os comentários de um perfil e saber o que fica de fora |
+| 2 | [Limpar e proteger](guia/2-limpar-e-proteger.md) | Tirar ruído sem mexer nas palavras e pseudonimizar quem comenta |
+| 3 | [Ler e classificar](guia/3-ler-e-classificar.md) | Um livro de códigos pronto para adaptar, a anotação à mão e, se quiser, um modelo de linguagem |
+| 4 | [Contar e interpretar](guia/4-contar-e-interpretar.md) | Contar por palavras sem confundir número com análise |
+| 🛡️ | [Cuidados](guia/cuidados.md) | Ética, LGPD e o que nunca publicar |
+| 🧭 | [Aprendizados do caminho](guia/aprendizados-do-caminho.md) | O que a gente descobriu fazendo e que pode poupar tempo de quem vem depois |
 
-## Como rodar a contagem dos eixos
+## O que tem nas pastas
+
+- `guia/`: os passos acima, em texto.
+- `codigo/`: notebooks e scripts em Python.
+  - `01_limpeza_csv_zeeschuimer.ipynb`: limpeza do CSV exportado.
+  - `02_limpeza_pseudonimizacao_ndjson.py`: leitura direta da exportação, com pseudonimização por chave secreta.
+  - `03_contagem_eixos.py`: contagem dos eixos de análise.
+- `decisoes/`: o registro das escolhas de método e do porquê de cada uma.
+- `dados/`: só um exemplo **inventado**, para testar o script de contagem.
+
+Para testar a contagem:
 ```
 pip install pandas
 python codigo/03_contagem_eixos.py dados/exemplo_ficticio.csv
 ```
 
-## Ética e proteção de dados
-- Só foram coletados conteúdos de acesso público.
-- Os autores foram pseudonimizados.
-- A correspondência entre códigos e perfis não é publicada, nem os comentários, os identificadores ou as imagens.
+## Quer contribuir?
 
-A pesquisa segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e a Resolução nº 510/2016 do Conselho Nacional de Saúde, art. 1º, parágrafo único, incisos II e III.
+- **Uma ideia, uma dúvida ou algo que pode melhorar:** abra uma [issue](../../issues).
+- **Uma mudança no código ou nos textos:** mande um pull request.
+- **Ao reutilizar:** cite a fonte e mantenha o mesmo cuidado com os dados das pessoas que comentam.
 
-## Use, adapte, melhore
-Este material foi pensado para ser **coletivo**. Ele pode ser usado:
-- como ponto de partida para estudar a violência política contra outras parlamentares;
-- para adaptar o livro de códigos a outras plataformas;
-- para melhorar os scripts;
-- ou só como inspiração para pensar método e ética na pesquisa com redes sociais.
+## Sobre esta pesquisa
 
-Para contribuir:
-- **Sugestões, dúvidas e erros encontrados:** abra uma [issue](../../issues).
-- **Melhorias no código ou nos documentos:** envie um pull request.
-- **Ao reutilizar:** cite a fonte (abaixo) e mantenha o cuidado com os dados das pessoas que comentam. Nada de publicar comentários, nomes de usuário ou identificadores.
+O material nasceu do Trabalho de Conclusão de Curso *Entre a presença digital e a violência: discurso de ódio e impasses para mulheres negras na política a partir de Talíria Petrone*:
+- Curso de Graduação em História, Universidade Federal de Santa Catarina, 2026.
+- Orientação de Janine Gomes da Silva.
+- A pesquisa faz parte do projeto PIBIC/CNPq do Laboratório de Estudos de Gênero e História (LEGH/UFSC).
 
-## Como citar
+O fluxo metodológico também é discutido no artigo de Davidson, Decker e Silva (no prelo).
+
+**Como citar**
 DAVIDSON, Raquel de Queiroz. **Violência política de gênero e raça nos comentários do X**: material de pesquisa. [S. l.]: GitHub, 2026. Disponível em: https://github.com/rqlqrzdvdsn/vpg-comentarios-x. Acesso em: [data de acesso].
 
-## Licenças
-- Textos da pasta `docs/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR).
-- Código da pasta `codigo/`: licença MIT (arquivo [LICENSE](LICENSE)).
+**Licenças**
+- Textos: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR).
+- Código: MIT ([LICENSE](LICENSE)).

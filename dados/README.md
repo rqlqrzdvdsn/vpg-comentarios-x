@@ -6,7 +6,7 @@ Os comentários coletados **não são publicados**, nem parcialmente:
 - Opiniões políticas e dados sobre origem racial são dados sensíveis pela Lei Geral de Proteção de Dados (Lei nº 13.709/2018, art. 5º, II, e art. 11).
 - A pesquisa segue a Resolução nº 510/2016 do Conselho Nacional de Saúde.
 
-A decisão está registrada em [docs/decisoes/0003-dados-de-trabalho-nao-publicados.md](../docs/decisoes/0003-dados-de-trabalho-nao-publicados.md).
+A decisão está registrada em [decisoes/0003-dados-de-trabalho-nao-publicados.md](../decisoes/0003-dados-de-trabalho-nao-publicados.md).
 
 O único arquivo desta pasta, `exemplo_ficticio.csv`, tem **frases inventadas** e códigos de autor que não existem no corpus. Ele serve só para testar o script de contagem:
 

@@ -273,7 +273,7 @@ pd.DataFrame({'hash': list(codigos), 'codigo': list(codigos.values())}).to_csv(A
 print(f'Usuários distintos com código: {len(codigos)}')
 
 
-# %% [8] Intervalo entre publicação e coleta (para o Apêndice A) -------------
+# %% [8] Intervalo entre publicação e coleta (para o registro da coleta) -------------
 comentarios['intervalo_dias'] = (comentarios['coletado_em'] - comentarios['criado_em']).dt.total_seconds() / 86400
 print(comentarios['intervalo_dias'].describe().round(1))
 
@@ -320,7 +320,7 @@ for _, r in com_imagem.iterrows():
 print(f'Imagens baixadas; falhas: {falhas}')
 
 
-# %% [11] Relatório da etapa (números para os Apêndices A e B) ---------------
+# %% [11] Relatório da etapa (números para o registro da coleta) ---------------
 relatorio = {
     'arquivos_ndjson': len(arquivos),
     'linhas_lidas': len(registros),

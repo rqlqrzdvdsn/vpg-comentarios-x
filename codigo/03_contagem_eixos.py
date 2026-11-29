@@ -1,23 +1,23 @@
 # -*- coding: utf-8 -*-
 """
-Contagem dos eixos da análise (seção 3.3 do TCC; ver docs/termos_eixos.md).
+Contagem dos eixos da análise (ver guia/4-contar-e-interpretar.md).
 
 Uso:
     python 03_contagem_eixos.py caminho/para/corpus.csv
 
 O CSV precisa ter as colunas `comentario_texto_limpo` e `autor_codigo`
-(ver docs/dicionario_de_dados.md). O script só imprime números: nenhum
+(ver guia/dicionario-de-dados.md). O script só imprime números: nenhum
 texto de comentário e nenhum código de autor aparece na saída.
 
 Os números indicam a ordem de grandeza de cada padrão. A busca por palavras
 também encontra usos que não são ataques e deixa de fora grafias imprevistas;
-por isso, todos os comentários citados no TCC foram lidos um a um.
+por isso, todo comentário usado como exemplo deve ser lido um a um.
 """
 import sys
 
 import pandas as pd
 
-# Expressões regulares do Apêndice D do TCC (docs/termos_eixos.md), sem distinção entre maiúsculas e minúsculas.
+# Expressões regulares de guia/4-contar-e-interpretar.md, sem distinção entre maiúsculas e minúsculas.
 # O eixo "maternidade e feminilidade" não tem contagem por palavras: os termos
 # (louça, tanque, cozinha, filho) aparecem sobretudo em comentários que não são
 # ataques, e os exemplos foram localizados pela leitura.
