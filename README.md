@@ -44,14 +44,13 @@ python codigo/03_contagem_eixos.py dados/exemplo_ficticio.csv
 
 ## Sobre esta pesquisa
 
-O material nasceu do Trabalho de Conclusão de Curso *Entre a presença digital e a violência: discurso de ódio e impasses para mulheres negras na política a partir de Talíria Petrone*:
+O material nasceu como pesquisa de iniciação científica, com bolsa PIBIC/CNPq, dentro do projeto **"Impasses para a presença de mulheres em espaços de poder: assédio nas universidades e violência política de gênero (estudo comparado entre América Latina e França)"**:
+- desenvolvido no Laboratório de Estudos de Gênero e História (LEGH/UFSC);
+- financiado pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), processo nº 406634/2023-8.
+
+Depois, a pesquisa se desdobrou no Trabalho de Conclusão de Curso *Entre a presença digital e a violência: discurso de ódio e impasses para mulheres negras na política a partir de Talíria Petrone*:
 - Curso de Graduação em História, Universidade Federal de Santa Catarina, 2026.
 - Orientação de Janine Gomes da Silva.
-
-A pesquisa faz parte do projeto **"Impasses para a presença de mulheres em espaços de poder: assédio nas universidades e violência política de gênero (estudo comparado entre América Latina e França)"**:
-- desenvolvido no Laboratório de Estudos de Gênero e História (LEGH/UFSC);
-- financiado pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), processo nº 406634/2023-8;
-- com bolsa de iniciação científica PIBIC/CNPq.
 
 O fluxo metodológico também é discutido no artigo de Davidson, Decker e Silva (no prelo).
 
