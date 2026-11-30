@@ -48,14 +48,14 @@ O material nasceu como pesquisa de iniciação científica, com bolsa PIBIC/CNPq
 - desenvolvido no Laboratório de Estudos de Gênero e História (LEGH/UFSC);
 - financiado pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), processo nº 406634/2023-8.
 
-Depois, a pesquisa se desdobrou no Trabalho de Conclusão de Curso *Entre a presença digital e a violência: discurso de ódio e impasses para mulheres negras na política a partir de Talíria Petrone*:
+Depois, a pesquisa se desdobrou no Trabalho de Conclusão de Curso *Entre a presença digital e a violência: discurso de ódio e impasses para mulheres negras na política a partir do caso de Talíria Petrone*:
 - Curso de Graduação em História, Universidade Federal de Santa Catarina, 2026.
 - Orientação de Janine Gomes da Silva.
 
 O fluxo metodológico também é discutido no artigo de Davidson, Decker e Silva (no prelo).
 
 **Como citar**
-DAVIDSON, Raquel de Queiroz. **Violência política de gênero e raça nos comentários do X**: material de pesquisa. [S. l.]: GitHub, 2026. Disponível em: https://github.com/rqlqrzdvdsn/vpg-comentarios-x. Acesso em: [data de acesso].
+DAVIDSON, Raquel de Queiroz. **Violência política de gênero e raça nos comentários do X**: um guia aberto. [S. l.]: GitHub, 2026. Disponível em: https://github.com/rqlqrzdvdsn/vpg-comentarios-x. Acesso em: [data de acesso].
 
 **Apoio**
 Esta pesquisa contou com o apoio do CNPq (processo nº 406634/2023-8) e do programa PIBIC/CNPq-UFSC.
